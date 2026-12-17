@@ -3,14 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Jer-Z Nails &amp; Spa sample site</title>
-<meta name="description" content="Manicures, pedicures, gel, acrylic and nail art at 200 Larchmont Boulevard, Suite 6, Mount Laurel, New Jersey. Hours, photos and a call button.">
-<meta name="claude:search" content="A sample one-page website for Jer-Z Nails and Spa in Mount Laurel, New Jersey, in the salon's own red, green and cream with its JER Z badge, photos of nail sets and the salon from its Google listing, services, hours with today marked, address and a call button.">
+<title>Jer-Z Nails &amp; Spa, Mount Laurel NJ (sample site)</title>
+<meta name="description" content="Jer-Z Nails &amp; Spa on Larchmont Boulevard in Mount Laurel, NJ. Manicures, pedicures, gel, acrylic and nail art. Open Tuesday to Sunday. Call (856) 222-9933.">
 <meta name="theme-color" content="#fbf6f0">
-<meta property="og:title" content="Jer-Z Nails &amp; Spa sample site">
-<meta property="og:description" content="Manicures, pedicures, gel, acrylic and nail art in Mount Laurel, New Jersey.">
+<meta property="og:title" content="Jer-Z Nails &amp; Spa, Mount Laurel NJ">
+<meta property="og:description" content="Manicures, pedicures, gel, acrylic and nail art on Larchmont Boulevard in Mount Laurel, NJ.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="photos/shopfront-sign.jpg">
+<meta property="og:image" content="photos/shopfront-sign-crop.jpg">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,10 +19,10 @@
  --bg:#fbf6f0;--paper:#ffffff;--blush:#f7e9e4;--ink:#2a1c19;--muted:#6a5853;--line:#ead9d2;
  --red:#b0182f;--red-dk:#8d1124;--green:#1b6b55;--green-dk:#134d3d;--gold:#c8ad6e;
  --display:"Fraunces",Georgia,"Times New Roman",serif;--text:"DM Sans","Helvetica Neue",Arial,sans-serif;
- --gut:20px;--sec:72px;--bar:0px;--ease:cubic-bezier(.2,.8,.2,1)}
-@media (min-width:700px){:root{--gut:40px;--sec:104px}}
+ --gut:20px;--sec:64px;--bar:0px;--r:8px;--ease:cubic-bezier(.2,.8,.2,1)}
+@media (min-width:700px){:root{--gut:40px;--sec:96px}}
 @media (min-width:1100px){:root{--gut:64px}}
-@media (max-width:699px){:root{--bar:76px}}
+@media (max-width:699px){:root{--bar:calc(76px + env(safe-area-inset-bottom))}}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--text);-webkit-font-smoothing:antialiased;overflow-x:clip;padding-bottom:var(--bar)}
@@ -35,31 +34,27 @@ h2{font-size:clamp(32px,2.2vw + 22px,50px);line-height:1.05;font-weight:800;colo
 h3{font-size:22px;line-height:1.2;font-weight:700}
 :focus-visible{outline:3px solid var(--green);outline-offset:3px}
 .wrap{width:min(100% - 2*var(--gut),1180px);margin-inline:auto}
-.kicker{display:inline-flex;align-items:center;gap:10px;font:700 13px/1 var(--text);letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
-.kicker::before{content:"";width:22px;height:2px;background:currentColor}
-.lead{font-size:19px;color:var(--muted);max-width:34em}
+.lead{font-size:18px;color:var(--muted);max-width:34em}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip{position:absolute;left:12px;top:-80px;z-index:50;background:var(--ink);color:#fff;padding:12px 16px;text-decoration:none;border-radius:8px}
+.skip{position:absolute;left:12px;top:-80px;z-index:50;background:var(--ink);color:#fff;padding:12px 16px;text-decoration:none;border-radius:var(--r)}
 .skip:focus{top:12px}
 
-/* sample banner */
 .sample{background:var(--ink);color:#f6efe8;font-size:14px;line-height:1.45;text-align:center;padding:9px var(--gut)}
 .sample b{color:#fff}
 
-/* nav */
-.nav{position:sticky;top:0;z-index:20;background:rgba(251,246,240,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(251,246,240,.95);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;min-height:44px}
-.brand svg{width:44px;height:44px;flex:none;border-radius:4px;box-shadow:0 1px 2px rgba(42,28,25,.25)}
+.brand svg{width:44px;height:44px;flex:none;border-radius:3px;box-shadow:0 1px 2px rgba(42,28,25,.25)}
 .brand span{font:800 21px/1 var(--display);font-variation-settings:"SOFT" 100;color:var(--red);letter-spacing:.01em}
 .brand small{display:block;font:600 11px/1.2 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-top:4px}
 .nav ul{display:none;list-style:none;margin:0;padding:0;gap:4px}
-.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;border-radius:8px}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;border-radius:var(--r)}
 .nav ul a:hover{background:var(--blush)}
 @media (min-width:860px){.nav ul{display:flex}}
+@media (max-width:699px){.nav .btn{display:none}}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font:600 16px/1 var(--text);text-decoration:none;border:2px solid transparent;transition:background .2s,transform .2s var(--ease);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:var(--r);font:600 16px/1 var(--text);text-decoration:none;border:2px solid transparent;transition:background .2s;white-space:nowrap}
 .btn svg{width:18px;height:18px;flex:none}
 .btn--red{background:var(--red);color:#fff}
 .btn--red:hover{background:var(--red-dk)}
@@ -67,132 +62,125 @@ h3{font-size:22px;line-height:1.2;font-weight:700}
 .btn--line:hover{background:var(--ink);color:#fff}
 .btn--cream{background:#fff;color:var(--green-dk)}
 .btn--cream:hover{background:var(--bg)}
-.btn:active{transform:translateY(1px)}
 .nav .btn{min-height:44px;padding:0 16px;font-size:15px}
-@media (max-width:420px){.nav .btn .t{display:none}.nav .btn{width:44px;padding:0}}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
+.tlink{font-weight:600;text-underline-offset:3px}
 
-/* hero */
-.hero{padding:36px 0 56px;position:relative}
-.hero .wrap{display:grid;gap:36px;align-items:center}
-@media (min-width:960px){.hero{padding:64px 0 88px}.hero .wrap{grid-template-columns:1.02fr 1fr;gap:56px}}
-.lockup{display:flex;align-items:center;gap:clamp(14px,2vw,22px);margin-bottom:22px}
-.lockup svg{width:clamp(84px,11vw,128px);height:auto;aspect-ratio:1;flex:none;border-radius:6px;box-shadow:0 2px 0 #0d3a2e,0 10px 24px -12px rgba(19,77,61,.55)}
-.lockup h1{font-size:clamp(50px,7.6vw,104px);line-height:.88;font-weight:900;color:var(--red);text-shadow:0 2px 0 #5c0b18,0 3px 0 #3d0710;letter-spacing:.005em}
+/* top of page */
+.hero{padding:28px 0 48px}
+.hero .wrap{display:grid;gap:28px;align-items:center}
+@media (min-width:960px){.hero{padding:60px 0 80px}.hero .wrap{grid-template-columns:1.02fr 1fr;gap:56px}}
+.lockup{display:flex;align-items:center;gap:clamp(14px,2vw,22px);margin-bottom:20px}
+.lockup svg{width:clamp(80px,11vw,128px);height:auto;aspect-ratio:1;flex:none;border-radius:4px;box-shadow:0 2px 0 #0d3a2e,0 10px 24px -12px rgba(19,77,61,.55)}
+.lockup h1{font-size:clamp(46px,7.6vw,104px);line-height:.88;font-weight:900;color:var(--red);text-shadow:0 2px 0 #5c0b18,0 3px 0 #3d0710;letter-spacing:.005em}
 .lockup h1 .amp{font-style:italic;font-weight:800}
-.where{font:600 15px/1.4 var(--text);letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
-.hero .lead{margin-bottom:26px;color:var(--ink);font-size:20px}
-.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:24px;font-size:15px;color:var(--muted)}
-.facts span{display:inline-flex;align-items:center;gap:8px}
-.facts svg{width:18px;height:18px;flex:none}
-.stars{color:#d79b18}
+.hero .lead{margin-bottom:24px;color:var(--ink);font-size:20px}
+.facts{display:grid;gap:6px;margin-top:22px;font-size:16px;color:var(--muted)}
 .today{font-weight:600;color:var(--ink)}
-.today i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2f9b6a;margin-right:6px;font-style:normal;vertical-align:1px}
+.today i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2f9b6a;margin-right:8px;vertical-align:1px}
 .today.closed i{background:#c2402f}
 
-.collage{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:auto auto;gap:12px;position:relative}
-.collage figure{margin:0;border-radius:14px;overflow:hidden;background:var(--blush);box-shadow:0 18px 40px -24px rgba(42,28,25,.55)}
+.collage{display:grid;grid-template-columns:1.15fr 1fr;grid-template-rows:1fr 1fr;gap:10px;aspect-ratio:1.2/1}
+.collage figure{margin:0;border-radius:var(--r);overflow:hidden;background:var(--blush)}
 .collage img{width:100%;height:100%;object-fit:cover}
-.collage .a{grid-row:1/3;aspect-ratio:4/5}
-.collage .b{aspect-ratio:1}
-.collage .c{aspect-ratio:1}
-.collage .tag{position:absolute;left:-10px;bottom:22px;background:#fff;border-radius:12px;padding:10px 14px;box-shadow:0 10px 30px -14px rgba(42,28,25,.5);font-size:14px;line-height:1.35;display:flex;gap:10px;align-items:center;max-width:240px}
-.collage .tag svg{width:34px;height:34px;flex:none;border-radius:3px}
-@media (max-width:699px){.collage .tag{left:8px;bottom:8px}}
+.collage .a{grid-row:1/3}
+@media (max-width:699px){
+ .hero .wrap>div:first-child{order:2}
+ .collage{order:1;grid-template-columns:1.6fr 1fr 1fr;grid-template-rows:1fr;aspect-ratio:auto;height:190px;gap:6px}
+ .collage .a{grid-row:auto}
+}
 
-/* storefront */
-.store{position:relative;background:var(--green);color:#fff}
-.store figure{margin:0;position:relative}
-.store img{width:100%;height:clamp(220px,34vw,460px);object-fit:cover;object-position:50% 45%}
-.store figcaption{position:absolute;inset:auto 0 0 0;padding:60px 0 22px;background:linear-gradient(to top,rgba(14,40,32,.88),rgba(14,40,32,0))}
-.store figcaption .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px}
-.store strong{display:block;font:800 clamp(24px,2vw + 14px,36px)/1.1 var(--display);font-variation-settings:"SOFT" 100}
-.store figcaption p{opacity:.9;font-size:16px}
+/* the sign */
+.store{background:var(--green-dk);color:#fff}
+.store img{width:100%;height:auto;aspect-ratio:1405/320;object-fit:cover}
+.store .bar{padding:20px 0 22px}
+.store .bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.store strong{display:block;font:800 clamp(24px,2vw + 14px,34px)/1.1 var(--display);font-variation-settings:"SOFT" 100}
+.store .bar p{opacity:.9;font-size:16px}
+@media (max-width:699px){.store img{aspect-ratio:auto;height:150px;object-position:8% 50%}}
 
-/* sections */
 section{padding:var(--sec) 0}
-.head{display:grid;gap:14px;margin-bottom:40px;max-width:720px}
 .alt{background:var(--blush)}
 
-/* services */
-.svc{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
-.card{background:var(--paper);border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
-.card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 70%}
-.card div{padding:18px 20px 22px}
-.card h3{color:var(--red);margin-bottom:6px}
-.card p{color:var(--muted);font-size:16px}
-.price-note{margin-top:26px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
-.ph{border:2px dashed #d7b8ae;border-radius:12px;padding:14px 18px;color:var(--muted);font-size:15px;background:rgba(255,255,255,.6)}
-.ph b{color:var(--ink);display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+/* menu */
+.menu-wrap{display:grid;gap:28px}
+@media (min-width:900px){.menu-wrap{grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}}
+.menu-wrap .intro{display:grid;gap:14px}
+.menu-wrap .intro .btns{margin-top:6px}
+.menu{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:var(--r);padding:8px 24px 18px}
+.menu ul{list-style:none;margin:0;padding:0}
+.menu li{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.menu li:last-child{border-bottom:0}
+.menu h3{color:var(--red);font-size:23px}
+.menu li p{grid-column:1/2;color:var(--muted);font-size:16px}
+.menu .price{grid-row:1/3;grid-column:2;align-self:center;font:700 18px/1 var(--display);color:var(--muted);border-bottom:2px dotted #cdb2a8;min-width:64px;text-align:right;padding-bottom:4px}
+.menu .fill{margin-top:12px;font-size:14px;color:var(--muted)}
 
-/* gallery */
-.gal{columns:2 170px;column-gap:12px}
-@media (min-width:900px){.gal{columns:4}}
-.gal figure{margin:0 0 12px;break-inside:avoid;border-radius:12px;overflow:hidden;background:var(--blush);position:relative}
-.gal img{width:100%;transition:transform .6s var(--ease)}
-.gal figure:hover img{transform:scale(1.04)}
-.gal figcaption{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:600}
-.ig{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;padding:20px 22px;border-radius:16px;background:var(--paper);border:1px solid var(--line)}
-.ig svg.igl{width:40px;height:40px;flex:none}
-.ig p{flex:1 1 260px}
-.credit{margin-top:16px;font-size:14px;color:var(--muted)}
+/* nails */
+.gal-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px 24px;margin-bottom:30px}
+.gal-head div{display:grid;gap:10px}
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+@media (min-width:760px){.gal{grid-template-columns:repeat(3,1fr);gap:12px}}
+.gal a,.gal .tile{display:block;aspect-ratio:1;border-radius:var(--r);overflow:hidden;background:var(--paper)}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal .low img{object-position:50% 100%}
+.gal .ig{background:var(--red);color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;padding:22px}
+.gal .ig svg{width:44px;height:44px}
+.gal .ig b{font:800 clamp(20px,1.4vw + 12px,28px)/1.15 var(--display);font-variation-settings:"SOFT" 100}
+.gal .ig span{font-size:15px;opacity:.92}
+.gal .yours{border:1px solid #e2c7bd;display:flex;flex-direction:column;justify-content:center;gap:8px;padding:22px;color:var(--muted);font-size:15px;background:#fffaf7}
+.gal .yours b{color:var(--ink);font:700 20px/1.2 var(--display);font-variation-settings:"SOFT" 100}
 
 /* inside */
-.inside{display:grid;gap:18px}
-@media (min-width:860px){.inside{grid-template-columns:1.5fr 1fr 1fr;align-items:stretch}}
-.inside figure{margin:0;border-radius:16px;overflow:hidden;position:relative;min-height:260px;background:var(--blush)}
+.inside{display:grid;gap:14px;margin-top:30px}
+@media (min-width:860px){.inside{grid-template-columns:1.5fr 1fr 1fr}}
+.inside figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative;min-height:260px;background:var(--blush)}
 .inside img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.inside figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
-.inside .note{background:var(--green);color:#fff;border-radius:16px;padding:26px 24px;display:flex;flex-direction:column;gap:14px}
-.inside .note h3{font-size:26px}
-.inside .note .ph{color:#d8ebe3;border-color:rgba(255,255,255,.45);background:transparent}
-.inside .note .ph b{color:#fff}
+.inside figcaption{position:absolute;left:0;bottom:0;background:rgba(255,255,255,.94);border-top-right-radius:var(--r);padding:7px 12px;font-size:14px;font-weight:600}
+.note{background:var(--green);color:#fff;border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column;gap:12px}
+.note small{font:600 13px/1.3 var(--text);letter-spacing:.06em;text-transform:uppercase;color:#cfe5dc}
+.note blockquote{margin:0;font:italic 500 21px/1.4 var(--display);font-variation-settings:"SOFT" 100;color:#eef6f2}
+.note p{font-size:14px;color:#cfe5dc;margin-top:auto}
 
 /* visit */
-.visit{display:grid;gap:22px}
+.visit{display:grid;gap:18px;margin-top:30px}
 @media (min-width:900px){.visit{grid-template-columns:1.1fr 1fr}}
-.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px 24px}
-.addr{font:800 clamp(30px,2.4vw + 18px,46px)/1.05 var(--display);font-variation-settings:"SOFT" 100;color:var(--red);margin:6px 0 10px}
-.panel ul{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:8px;color:var(--muted);font-size:16px}
-.panel li{display:flex;gap:10px;align-items:flex-start}
-.panel li svg{width:20px;height:20px;flex:none;margin-top:3px;color:var(--green)}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column}
+.addr{font:800 clamp(30px,2.4vw + 18px,46px)/1.05 var(--display);font-variation-settings:"SOFT" 100;color:var(--red);margin:0 0 8px}
+.panel .extras{margin:16px 0 22px;color:var(--muted);font-size:16px}
+.panel .rate{margin-top:auto;padding-top:22px;font-size:16px;color:var(--muted)}
+.panel .rate b{color:var(--ink)}
 .hours{width:100%;border-collapse:collapse;font-size:17px}
 .hours th,.hours td{padding:12px 6px;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
 .hours td{text-align:right;font-variant-numeric:tabular-nums}
 .hours tr.is-today{background:var(--blush)}
-.hours tr.is-today th{font-weight:700}
-.hours tr.is-today th::after{content:"Today";margin-left:10px;font:700 11px/1 var(--text);letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--green);padding:4px 7px;border-radius:999px;vertical-align:2px}
+.hours tr.is-today th,.hours tr.is-today td{font-weight:700}
+.hours tr.is-today th::after{content:"today";margin-left:8px;font:600 14px/1 var(--text);color:var(--green)}
 .hours .off td{color:var(--red);font-weight:600}
-.review{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:15px;color:var(--muted)}
-.review .stars{font-size:20px;letter-spacing:2px}
-.review strong{font-size:22px;color:var(--ink);font-family:var(--display)}
+.credit{margin-top:16px;font-size:15px;color:var(--muted)}
 
-/* closing */
-.closing{background:var(--green);color:#fff;text-align:center;padding:84px 0 92px;position:relative;overflow:hidden}
-.closing::before{content:"";position:absolute;inset:14px;border:2px solid var(--gold);border-radius:6px;pointer-events:none;opacity:.7}
-.closing svg.big{width:110px;height:110px;margin:0 auto 22px;border-radius:6px;box-shadow:0 0 0 3px rgba(255,255,255,.15)}
+/* end */
+.closing{background:var(--green);color:#fff;text-align:center;padding:80px 0 88px;position:relative}
+.closing::before{content:"";position:absolute;inset:14px;border:2px solid var(--gold);border-radius:4px;pointer-events:none;opacity:.7}
+.closing svg.big{width:104px;height:104px;margin:0 auto 22px;border-radius:4px;display:block}
 .closing h2{color:#fff;margin-bottom:12px}
 .closing p{opacity:.9;margin-bottom:28px;font-size:18px}
 .closing .btns{justify-content:center}
 .closing .btn--line{border-color:#fff;color:#fff}
 .closing .btn--line:hover{background:#fff;color:var(--green-dk)}
+@media (max-width:699px){.closing{display:none}}
 footer{padding:36px 0 44px;font-size:14px;color:var(--muted)}
 footer .wrap{display:grid;gap:10px}
 footer b{color:var(--ink)}
 
-/* mobile call bar */
-.callbar{position:fixed;inset:auto 0 0 0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,246,240,.96);border-top:1px solid var(--line);display:flex;gap:10px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.callbar .btn{flex:1;min-height:52px}
+/* phone bar */
+.callbar{position:fixed;inset:auto 0 0 0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,246,240,.97);border-top:1px solid var(--line);display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px}
+.callbar .btn{min-height:52px;padding:0 10px;font-size:15px;gap:7px}
 @media (min-width:700px){.callbar{display:none}}
 
-/* gentle reveal */
-@media (prefers-reduced-motion:no-preference){
- .js .rise{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+@media (prefers-reduced-motion:no-preference) and (min-width:700px){
+ .js .rise{opacity:0;transform:translateY(8px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
  .js .rise.in{opacity:1;transform:none}
- .js .collage figure{opacity:0;transform:translateY(16px) scale(.98);animation:pop .8s var(--ease) forwards}
- .js .collage .b{animation-delay:.12s}.js .collage .c{animation-delay:.24s}
- .js .collage .tag{opacity:0;animation:pop .7s var(--ease) .5s forwards}
- @keyframes pop{to{opacity:1;transform:none}}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
@@ -216,7 +204,7 @@ footer b{color:var(--ink)}
  <div class="wrap">
   <a class="brand" href="#top" aria-label="Jer-Z Nails and Spa, back to top"><svg aria-hidden="true"><use href="#jz-logo"/></svg><span>Jer-Z<small>Nails &amp; Spa</small></span></a>
   <nav aria-label="Sections"><ul><li><a href="#services">Services</a></li><li><a href="#gallery">Our nails</a></li><li><a href="#salon">The salon</a></li><li><a href="#visit">Hours &amp; directions</a></li></ul></nav>
-  <a class="btn btn--red" href="tel:+18562229933" aria-label="Call (856) 222-9933"><svg aria-hidden="true"><use href="#i-phone"/></svg><span class="t">(856) 222-9933</span></a>
+  <a class="btn btn--red" href="tel:+18562229933"><svg aria-hidden="true"><use href="#i-phone"/></svg>(856) 222-9933</a>
  </div>
 </header>
 
@@ -228,78 +216,74 @@ footer b{color:var(--ink)}
     <svg role="img" aria-label="Jer-Z logo"><use href="#jz-logo"/></svg>
     <h1><span class="vh">Jer-Z </span>Nails <span class="amp">&amp;</span><br>Spa</h1>
    </div>
-   <p class="where">Jer-Z &middot; Mount Laurel, NJ</p>
-   <p class="lead">Manicures, pedicures, gel, acrylic and custom nail art at 200 Larchmont Boulevard, Suite 6.</p>
+   <p class="lead">Manicures, pedicures, gel, acrylic and nail art on Larchmont Boulevard in Mount Laurel.</p>
    <div class="btns">
     <a class="btn btn--red" href="tel:+18562229933"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call to book</a>
     <a class="btn btn--line" href="#gallery">See our nails</a>
    </div>
    <div class="facts">
     <span class="today" id="today-line"><i></i><span>Open Tuesday to Sunday</span></span>
-    <span><b class="stars" aria-hidden="true">&#9733;</b> 4.3 on Google from 113 reviews</span>
+    <span>Rated 4.3 out of 5 on Google from 113 reviews</span>
    </div>
   </div>
-  <div class="collage" aria-label="Nail sets from the salon">
-   <figure class="a"><img src="photos/nails-holiday-art.jpg" width="789" height="712" alt="Long coffin nails painted with candy canes, holly and a snowman for the holidays"></figure>
-   <figure class="b"><img src="photos/nails-red-silver-gold.jpg" width="591" height="712" alt="Short nails in deep red with silver and gold glitter accents"></figure>
-   <figure class="c"><img src="photos/nails-nude-coffin.jpg" width="1051" height="712" alt="Long nude coffin nails"></figure>
-   <div class="tag"><svg aria-hidden="true"><use href="#jz-logo"/></svg><span><b>Holiday sets</b><br>Red, green and glitter, ready for December.</span></div>
+  <div class="collage">
+   <figure class="a"><img src="photos/nails-holiday-art.jpg" width="789" height="712" alt="Long nails painted with candy canes, holly and a snowman"></figure>
+   <figure class="b"><img src="photos/nails-red-silver-gold.jpg" width="591" height="712" alt="Short deep red nails with silver and gold glitter"></figure>
+   <figure class="c"><img src="photos/nails-rhinestone.jpg" width="635" height="635" alt="Nude nails with rhinestones and silver accents"></figure>
   </div>
  </div>
 </div>
 
 <div class="store">
- <figure>
-  <img src="photos/shopfront-sign.jpg" width="1405" height="560" alt="The Jer-Z Nails and Spa sign over the salon, with the green JER Z badge and big red letters">
-  <figcaption><div class="wrap"><div><strong>Look for the red sign.</strong><p>200 Larchmont Boulevard, Suite 6, Mount Laurel</p></div><a class="btn btn--cream" href="https://www.google.com/maps/search/?api=1&amp;query=Jer-Z+Nails+and+Spa+200+Larchmont+Blvd+Mount+Laurel+NJ+08054" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a></div></figcaption>
- </figure>
+ <img src="photos/shopfront-sign-crop.jpg" width="1405" height="320" alt="The Jer-Z Nails and Spa sign over the salon, with the green JER Z badge and red letters">
+ <div class="bar"><div class="wrap"><div><strong>Look for the red sign.</strong><p>200 Larchmont Boulevard, Suite 6, Mount Laurel</p></div><a class="btn btn--cream" href="https://www.google.com/maps/search/?api=1&amp;query=Jer-Z+Nails+and+Spa+200+Larchmont+Blvd+Mount+Laurel+NJ+08054" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a></div></div>
 </div>
 
 <section id="services">
- <div class="wrap">
-  <div class="head rise"><span class="kicker">Services</span><h2>Everything for your hands and feet</h2><p class="lead">Call for prices and to book a time.</p></div>
-  <div class="svc">
-   <article class="card rise"><img src="photos/nails-deep-red.jpg" width="591" height="712" loading="lazy" alt="Short nails in a glossy deep red"><div><h3>Manicures</h3><p>Shaped, cleaned up and polished in the color you pick.</p></div></article>
-   <article class="card rise"><img src="photos/salon-pedicure-chairs.jpg" width="1051" height="712" loading="lazy" alt="A row of brown leather pedicure chairs in the salon"><div><h3>Pedicures</h3><p>Sit back in the pedicure chairs and let your feet rest.</p></div></article>
-   <article class="card rise"><img src="photos/nails-black-french.jpg" width="589" height="712" loading="lazy" alt="Nails with a French tip and small black designs"><div><h3>Gel nails</h3><p>Glossy color that lasts.</p></div></article>
-   <article class="card rise"><img src="photos/nails-red-studded.jpg" width="783" height="712" loading="lazy" alt="Long red acrylic nails with gold studs"><div><h3>Acrylic nails</h3><p>Full sets and fills, any length and shape.</p></div></article>
-   <article class="card rise"><img src="photos/nails-rhinestone.jpg" width="635" height="635" loading="lazy" alt="Nude nails with rhinestones and silver accents"><div><h3>Nail art</h3><p>Rhinestones, glitter, holiday designs or your own idea.</p></div></article>
+ <div class="wrap menu-wrap">
+  <div class="intro rise">
+   <h2>Services</h2>
+   <p class="lead">From a quick polish change to a full acrylic set with rhinestones. Not sure what you want? Bring a picture.</p>
   </div>
-  <div class="price-note rise">
-   <div class="ph"><b>Space for the price list</b>The salon's menu with prices goes here, so people know the cost before they call.</div>
+  <div class="menu rise">
+   <ul>
+    <li><h3>Manicure</h3><p>Shaped, cleaned up and polished in the color you pick.</p><span class="price">$</span></li>
+    <li><h3>Pedicure</h3><p>A soak and polish in one of the leather pedicure chairs.</p><span class="price">$</span></li>
+    <li><h3>Gel nails</h3><p>Gel polish, set under the lamp so you leave dry.</p><span class="price">$</span></li>
+    <li><h3>Acrylic nails</h3><p>Full sets and fills, any length and shape.</p><span class="price">$</span></li>
+    <li><h3>Nail art</h3><p>Rhinestones, glitter, French tips, candy canes or your own idea.</p><span class="price">$</span></li>
+   </ul>
+   <p class="fill">Prices go here once the salon sends its menu.</p>
   </div>
  </div>
 </section>
 
 <section id="gallery" class="alt">
  <div class="wrap">
-  <div class="head rise"><span class="kicker">Our nails</span><h2>Sets done at Jer-Z</h2><p class="lead">A few recent sets from the salon's Google page.</p></div>
-  <div class="gal rise">
-   <figure><img src="photos/nails-holiday-art.jpg" width="789" height="712" loading="lazy" alt="Holiday nail art with candy canes and holly"><figcaption>Holiday art</figcaption></figure>
-   <figure><img src="photos/nails-deep-red.jpg" width="591" height="712" loading="lazy" alt="Deep red short nails"><figcaption>Deep red</figcaption></figure>
-   <figure><img src="photos/nails-nude-coffin.jpg" width="1051" height="712" loading="lazy" alt="Nude coffin nails"><figcaption>Nude coffin</figcaption></figure>
-   <figure><img src="photos/nails-black-french.jpg" width="589" height="712" loading="lazy" alt="French tips with black designs"><figcaption>French with art</figcaption></figure>
-   <figure><img src="photos/nails-red-studded.jpg" width="783" height="712" loading="lazy" alt="Red nails with gold studs"><figcaption>Red and gold</figcaption></figure>
-   <figure><img src="photos/nails-rhinestone.jpg" width="635" height="635" loading="lazy" alt="Nails with rhinestones"><figcaption>Rhinestones</figcaption></figure>
-   <figure><img src="photos/nails-red-silver-gold.jpg" width="591" height="712" loading="lazy" alt="Red nails with silver and gold glitter"><figcaption>Glitter accents</figcaption></figure>
+  <div class="gal-head rise">
+   <div><h2>Recent sets</h2><p class="lead">Posted by Jer-Z customers on the salon's Google page.</p></div>
   </div>
-  <div class="ig rise">
-   <svg class="igl" aria-hidden="true"><use href="#i-ig"/></svg>
-   <p><b>More on Instagram.</b> See more sets at @jerznailss.</p>
-   <a class="btn btn--line" href="https://www.instagram.com/jerznailss/" target="_blank" rel="noopener">Open Instagram</a>
+  <div class="gal rise">
+   <a href="photos/nails-nude-coffin.jpg"><img src="photos/nails-nude-coffin.jpg" width="1051" height="712" loading="lazy" alt="Long nude coffin nails"></a>
+   <a href="photos/nails-red-studded.jpg"><img src="photos/nails-red-studded.jpg" width="783" height="712" loading="lazy" alt="Long red nails with gold studs"></a>
+   <a class="ig" href="https://www.instagram.com/jerznailss/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg><span><b>@jerznailss</b><br><span>More sets on Instagram</span></span></a>
+   <a href="photos/nails-black-french.jpg"><img src="photos/nails-black-french.jpg" width="589" height="712" loading="lazy" alt="French tips with small black designs"></a>
+   <div class="tile yours"><b>Your newest sets go here</b>Send your favorite photos from your phone or Instagram and they go right in this spot.</div>
+   <a class="low" href="photos/nails-deep-red.jpg"><img src="photos/nails-deep-red.jpg" width="591" height="712" loading="lazy" alt="Short nails in a glossy deep red"></a>
   </div>
  </div>
 </section>
 
 <section id="salon">
  <div class="wrap">
-  <div class="head rise"><span class="kicker">The salon</span><h2>Come in and relax</h2></div>
+  <h2 class="rise">Inside Suite 6</h2>
   <div class="inside rise">
-   <figure><img src="photos/salon-pedicure-chairs.jpg" width="1051" height="712" loading="lazy" alt="Pedicure chairs under framed flower pictures"><figcaption>The pedicure chairs</figcaption></figure>
-   <figure><img src="photos/salon-orchids.jpg" width="463" height="530" loading="lazy" alt="Orchids at the front desk, with nail stations behind"><figcaption>The front desk</figcaption></figure>
+   <figure><img src="photos/salon-pedicure-chairs.jpg" width="1051" height="712" loading="lazy" alt="Leather pedicure chairs under framed flower pictures"><figcaption>Pedicure chairs</figcaption></figure>
+   <figure><img src="photos/salon-orchids.jpg" width="463" height="530" loading="lazy" alt="Orchids at the front desk, with nail stations behind"><figcaption>Front desk</figcaption></figure>
    <div class="note">
-    <h3>Open six days a week, Sundays included.</h3>
-    <div class="ph"><b>Space for the owner's note</b>A few lines from the owner: how long Jer-Z has been in Mount Laurel and what you'd like people to know.</div>
+    <small>From the owner</small>
+    <blockquote>Your own words go here: how long you've been on Larchmont, and what your regulars love about the salon.</blockquote>
+    <p>Placeholder for the owner to fill in.</p>
    </div>
   </div>
  </div>
@@ -307,21 +291,17 @@ footer b{color:var(--ink)}
 
 <section id="visit" class="alt">
  <div class="wrap">
-  <div class="head rise"><span class="kicker">Hours &amp; directions</span><h2>Stop by Suite 6</h2></div>
+  <h2 class="rise">Under the red sign on Larchmont</h2>
   <div class="visit">
    <div class="panel rise">
     <p class="addr">200 Larchmont Blvd, Suite 6</p>
     <p>Mount Laurel, NJ 08054</p>
-    <ul>
-     <li><svg aria-hidden="true"><use href="#i-car"/></svg>Parking lot</li>
-     <li><svg aria-hidden="true"><use href="#i-access"/></svg>Wheelchair accessible entrance</li>
-     <li><svg aria-hidden="true"><use href="#i-card"/></svg>Cards accepted</li>
-    </ul>
+    <p class="extras">There's a parking lot, the entrance is wheelchair accessible, and cards are accepted.</p>
     <div class="btns">
      <a class="btn btn--red" href="tel:+18562229933"><svg aria-hidden="true"><use href="#i-phone"/></svg>(856) 222-9933</a>
      <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=Jer-Z+Nails+and+Spa+200+Larchmont+Blvd+Mount+Laurel+NJ+08054" target="_blank" rel="noopener">Get directions</a>
     </div>
-    <div class="review"><strong>4.3</strong><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</span><span>113 reviews on Google</span></div>
+    <p class="rate"><b>4.3 out of 5</b> on Google from 113 reviews. <a class="tlink" href="https://www.google.com/maps/search/?api=1&amp;query=Jer-Z+Nails+and+Spa+200+Larchmont+Blvd+Mount+Laurel+NJ+08054" target="_blank" rel="noopener">Read them</a></p>
    </div>
    <div class="panel rise">
     <h3 style="margin-bottom:8px">Opening hours</h3>
@@ -334,7 +314,7 @@ footer b{color:var(--ink)}
      <tr data-d="6"><th>Saturday</th><td>9 AM to 6 PM</td></tr>
      <tr data-d="0"><th>Sunday</th><td>10 AM to 4 PM</td></tr>
     </table>
-    <p class="credit">Booking ahead is best. Call to ask about walk-ins.</p>
+    <p class="credit">Call to book a time, or to ask if there's room for a walk-in.</p>
    </div>
   </div>
  </div>
@@ -343,8 +323,8 @@ footer b{color:var(--ink)}
 <div class="closing">
  <div class="wrap rise">
   <svg class="big" role="img" aria-label="Jer-Z logo"><use href="#jz-logo"/></svg>
-  <h2>Ready for new nails?</h2>
-  <p>Call Jer-Z Nails &amp; Spa to book your time.</p>
+  <h2>Book your next set</h2>
+  <p>Call and pick a time that works for you.</p>
   <div class="btns"><a class="btn btn--cream" href="tel:+18562229933"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (856) 222-9933</a><a class="btn btn--line" href="#visit">See the hours</a></div>
  </div>
 </div>
@@ -357,7 +337,7 @@ footer b{color:var(--ink)}
  </div>
 </footer>
 
-<div class="callbar"><a class="btn btn--red" href="tel:+18562229933"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call to book</a><a class="btn btn--line" href="#visit">Hours</a></div>
+<div class="callbar"><a class="btn btn--red" href="tel:+18562229933"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a><a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=Jer-Z+Nails+and+Spa+200+Larchmont+Blvd+Mount+Laurel+NJ+08054" target="_blank" rel="noopener">Directions</a><a class="btn btn--line" href="#visit">Hours</a></div>
 
 <script>
 document.documentElement.classList.add('js');
@@ -366,15 +346,16 @@ document.documentElement.classList.add('js');
  try{var parts={};new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(now).forEach(function(x){parts[x.type]=x.value});d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(parts.weekday);h=(+parts.hour%24)+(+parts.minute)/60}catch(e){}
  var open={0:[10,16],1:null,2:[10,19],3:[10,19],4:[10,19],5:[10,19],6:[9,18]};
  var row=document.querySelector('#hours tr[data-d="'+d+'"]');if(row)row.classList.add('is-today');
- var t=document.getElementById('today-line');if(!t)return;
- var span=t.querySelector('span'),o=open[d];
- function fmt(x){var p=x>=12?'PM':'AM',k=x%12||12;return k+' '+p}
- if(o&&h>=o[0]&&h<o[1]){span.textContent='Open today until '+fmt(o[1])}
- else if(o&&h<o[0]){span.textContent='Opens today at '+fmt(o[0])}
- else{t.classList.add('closed');var n=(d+1)%7;while(!open[n])n=(n+1)%7;var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];span.textContent='Closed now. Opens '+(n===(d+1)%7?'tomorrow':names[n])+' at '+fmt(open[n][0])}
- if(!('IntersectionObserver' in window)){document.querySelectorAll('.rise').forEach(function(e){e.classList.add('in')});return}
- var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
- document.querySelectorAll('.rise').forEach(function(e){io.observe(e)});
+ var t=document.getElementById('today-line');
+ if(t){var span=t.querySelector('span'),o=open[d];
+  function fmt(x){var p=x>=12?'PM':'AM',k=x%12||12;return k+' '+p}
+  if(o&&h>=o[0]&&h<o[1]){span.textContent='Open today until '+fmt(o[1])}
+  else if(o&&h<o[0]){span.textContent='Opens today at '+fmt(o[0])}
+  else{t.classList.add('closed');var n=(d+1)%7;while(!open[n])n=(n+1)%7;var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];span.textContent='Closed now. Opens '+(n===(d+1)%7?'tomorrow':names[n])+' at '+fmt(open[n][0])}}
+ var els=document.querySelectorAll('.rise');
+ if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -5% 0px'});
+ els.forEach(function(e){io.observe(e)});
 })();
 </script>
 </body>
