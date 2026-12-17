@@ -1,0 +1,8 @@
+<g transform="translate(16 222) rotate(40)">
+ <path class="p-ink" d="M-13 -80V-140C-13 -144 -10 -147 -6 -147H6C10 -147 13 -144 13 -140V-80Z"/>
+ <path class="p-grip" d="M-6 -140V-88M0 -140V-88M6 -140V-88"/>
+ <rect class="p-ink" x="-10" y="-82" width="20" height="7" rx="1.5"/>
+ <rect class="p-deep" x="-2.5" y="-75" width="5" height="44"/>
+ <path class="p-red" d="M-5 -33H5L9 -24C10 -12 8 -3 3 1C1 2 -1 2 -3 1C-8 -3 -10 -12 -9 -24Z"/>
+ <path class="p-wet" d="M-4 -22C-5 -14 -4 -8 -2 -4"/>
+</g>

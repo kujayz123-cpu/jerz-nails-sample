@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en" data-type="place" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jer-Z Nails and Spa sample site</title>
+<meta name="claude:search" content="A sample one-page website for Jer-Z Nails and Spa, a nail salon on Larchmont Boulevard in Mount Laurel, New Jersey. It lists the salon's services, the weekly hours with today marked, and the address and phone number. The hero is an ink drawing of a nail polish brush painting the words Nails and Spa in sign red, next to the green Jer-Z badge.">
+<meta name="description" content="Manicures, pedicures, gel and acrylic nails at 200 Larchmont Boulevard in Mount Laurel, New Jersey, with hours and a number to call and book.">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141313" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Jer-Z Nails and Spa sample site">
+<meta property="og:description" content="Manicures, pedicures, gel and acrylic nails at 200 Larchmont Boulevard, Mount Laurel, New Jersey.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d6f5c'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-weight='700' font-size='22' text-anchor='middle' fill='%23ffffff'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,700..900,0..100&family=DM+Sans:opsz,wght@9..40,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit/motion/motion.css">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#141313);
+ --g-alt:light-dark(#f1ede5,#1f1d1c);
+ --ink:light-dark(#17171a,#f3efe8);
+ --muted:light-dark(#55524d,#b5aea4);
+ --line:light-dark(#e2ddd3,#33302c);
+ --line-strong:light-dark(#a39d92,#5e5952);
+ --action:light-dark(#b0182f,#c8202f);
+ --action-ink:#ffffff;
+ --accent:light-dark(#1d6f5c,#5cc2a2);
+ --band:#134a3c;
+ --red:light-dark(#b0182f,#f0444f);
+ --green:#1d6f5c;
+ --letter-side:light-dark(#4a0d17,#000000);
+ --draw-line:light-dark(#17171a,#f3efe8);
+ --draw-cap:light-dark(#17171a,#2b2928);
+ --band-ink:#f3efe8;
+ --band-muted:#c7d8d1;
+ --font-display:"Fraunces",Georgia,"Times New Roman",serif;
+ --font-text:"DM Sans","Helvetica Neue",Arial,sans-serif;
+ --display-weight:700;
+ --display-tracking:0;
+ --nav:56px;--padt:96px;--padb:48px;--hgap:24px;--hpadb:24px;--bar:0px;--gut:24px;--gutter:12px;--head-gap:32px;
+ --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;
+ --t-label:13px;--t-small:14px;--t-body:16px;
+ --t-lead:clamp(18px,.19vw + 17.26px,20px);
+ --t-name:clamp(18px,.19vw + 17.26px,20px);
+ --t-h2:clamp(28px,1vw + 24px,40px);
+ --t-h1:min(112px,calc((100vw - 2 * var(--gut)) / 10.4));
+ --t-moment:clamp(40px,6vw,96px);
+ --r-sm:0;--r-btn:0;--btn-h:48px;
+ --ease:cubic-bezier(.2,.8,.2,1)}
+@media (min-width:640px){:root{--nav:72px;--padt:120px;--padb:72px;--hgap:48px;--hpadb:64px;--gut:48px;--gutter:24px;--head-gap:48px}}
+@media (min-width:1024px){:root{--gut:120px}}
+
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 var(--t-body)/1.625 var(--font-text);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+p{margin:0}
+b,strong{font-weight:600}
+h1,h2,h3,.type-moment,.brand .wm,.dir__addr,.sheet nav a,.svc-rows li,#about .mo-wh__text{font-variation-settings:"SOFT" 100}
+h1,h2,h3{margin:0;font-family:var(--font-display);font-weight:var(--display-weight);letter-spacing:var(--display-tracking);text-wrap:balance}
+h1{display:flex;flex-wrap:wrap;align-items:center;column-gap:.22em;row-gap:.2em;font-size:var(--t-h1);line-height:1;color:var(--red);font-weight:900;font-variation-settings:"SOFT" 100,"opsz" 72;text-transform:uppercase;letter-spacing:.03em;text-shadow:.035em .05em 0 var(--letter-side)}
+h1 .badge{width:1.08em;height:1.08em}
+h1 .h1-place{flex-basis:100%;text-shadow:none}
+h1{margin-top:.6em;margin-bottom:.3em}
+h1 .badge{width:1.25em;height:1.25em}
+.paint{position:relative;display:inline-block;flex:none;white-space:nowrap;margin-right:1.45em}
+.paint__word{display:inline-block}
+.paint__swash{position:absolute;left:0;bottom:-.3em;width:calc(100% + .04em);height:.28em;fill:var(--red);overflow:visible}
+.paint__brush{position:absolute;left:calc(100% - .177em);bottom:-.258em;width:1.6em;height:1.723em;overflow:visible}
+.paint__brush .p-ink{fill:var(--draw-cap);stroke:#151311;stroke-width:2.2;stroke-linejoin:round}
+.paint__brush .p-grip{fill:none;stroke:#5e5952;stroke-width:1.6;stroke-linecap:round}
+.paint__brush .p-deep{fill:#7d0f21;stroke:#151311;stroke-width:2.2}
+.paint__brush .p-red{fill:var(--red);stroke:#151311;stroke-width:2.2;stroke-linejoin:round}
+.paint__brush .p-wet{fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;opacity:.7}
+@media (max-width:639px){:root{--t-h1:calc((100vw - 2 * var(--gut)) / 8.8)}h1 .paint{flex-basis:auto}h1 .badge{margin-right:100%}}
+h1 .h1-place{margin-top:var(--s-2);font:500 var(--t-lead)/1.3 var(--font-text);text-transform:none;letter-spacing:0;color:var(--ink)}
+h2{font-size:var(--t-h2);line-height:1.1}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2 * var(--gut),1200px);margin-inline:auto;position:relative;z-index:1}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gutter)}
+.label{font:600 var(--t-label)/16px var(--font-text);letter-spacing:.04em;text-transform:uppercase;color:var(--ink);margin:0 0 var(--s-3)}
+
+main>section,footer.closing{min-height:calc(var(--h,1) * 100svh);padding:var(--padt) 0 calc(var(--padb) + var(--bar))}
+@media (max-width:639px){main>section:not(.hero),footer.closing{min-height:calc(var(--hm,1) * 100lvh)}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s-2);min-height:var(--btn-h);padding:0 var(--s-5);border-radius:var(--r-btn);border:1px solid transparent;font:500 var(--t-body)/1.2 var(--font-text);text-decoration:none;white-space:nowrap;cursor:pointer}
+.btn--primary{background:var(--action);color:var(--action-ink)}
+.m-arrow{flex:none;width:12px;height:12px;margin-right:-2px;overflow:visible;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.btn-row{display:flex;flex-wrap:wrap;gap:var(--s-3)}
+html:not([data-motion="off"]) .m-link.tap{display:inline-block;padding:10px 0;line-height:24px;background-origin:content-box;background-clip:content-box;font-weight:500}
+.m-link{text-decoration:none;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.tap{display:inline-block;min-height:44px;padding:10px 0;line-height:24px}
+html[data-motion="off"] .m-link{text-decoration:underline}
+
+.skip-link{position:absolute;left:0;top:8px;z-index:3;padding:10px 16px;background:var(--ink);color:var(--bg);font-weight:500;text-decoration:none;transform:translateY(-300%)}
+.skip-link:focus-visible{transform:none}
+.nav{position:fixed;inset:0 0 auto 0;z-index:10;height:var(--nav);background:var(--bg);border-bottom:1px solid var(--line)}
+.nav__bar{height:100%;display:flex;align-items:center;gap:var(--s-4)}
+.brand{display:inline-flex;align-items:baseline;gap:10px;min-height:44px;align-self:center;padding-top:6px;margin-right:auto;text-decoration:none;white-space:nowrap}
+.brand{align-items:center;gap:10px;padding-top:0}
+.badge{display:block;flex:none;width:40px;height:40px}
+.brand .wm{font:900 23px/1 var(--font-display);font-variation-settings:"SOFT" 100,"opsz" 72;letter-spacing:.03em;text-transform:uppercase;color:var(--red);text-shadow:.04em .05em 0 var(--letter-side)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.nav__links{display:none;gap:var(--s-2)}
+.nav__links a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s-3);font:500 15px/1 var(--font-text);color:var(--muted);text-decoration:none;white-space:nowrap;transition:color var(--m-out) var(--m-ease)}
+.nav__links a::after{content:"";position:absolute;left:var(--s-3);right:var(--s-3);top:calc(50% + 12px);height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform var(--m-out) var(--m-ease)}
+.nav__links a:is(:hover,:focus-visible){color:var(--ink);transition-duration:var(--m-in)}
+.nav__links a:is(:hover,:focus-visible)::after{transform:scaleX(1);transform-origin:left;transition-duration:var(--m-in)}
+.nav__toggle{display:none;min-height:44px;min-width:64px;padding:0 var(--s-3);border:1px solid var(--line-strong);border-radius:var(--r-btn);background:var(--bg);color:var(--ink);font:500 15px/1 var(--font-text);cursor:pointer}
+html.js .nav__toggle{display:inline-flex;align-items:center;justify-content:center}
+@media (min-width:1024px){.nav__links{display:flex}html.js .nav__toggle{display:none}}
+@media (max-width:639px){.nav__book{display:none}.brand .wm{font-size:20px}.brand .badge{width:36px;height:36px}}
+.sheet{position:fixed;inset:var(--nav) 0 0 0;z-index:9;background:var(--bg);overflow:auto;padding:var(--s-5) 0 var(--s-7)}
+.sheet[hidden]{display:none}
+.sheet nav{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.sheet nav a{display:flex;align-items:center;min-height:56px;border-bottom:1px solid var(--line);font:700 28px/1 var(--font-display);text-decoration:none}
+.sheet .btn{margin-top:var(--s-5);width:100%}
+.sheet__foot{margin-top:var(--s-6);color:var(--muted)}
+@media (min-width:640px){.sheet .btn{display:none}}
+
+.hero{display:grid;padding:calc(var(--nav) + var(--hgap)) 0 var(--hpadb)}
+html:not(.js) .hero{padding-bottom:calc(var(--hpadb) + var(--bar))}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-5);align-content:start}
+.notice{font-size:var(--t-small);line-height:20px;color:var(--muted);max-width:52ch;margin-bottom:var(--s-4);padding-left:var(--s-3);border-left:2px solid var(--accent)}
+.notice b{color:var(--ink)}
+.hero__lead{font-size:var(--t-lead);line-height:1.5;margin-top:var(--s-4);max-width:36ch}
+.hero .btn-row{margin-top:var(--s-5)}
+.hero__fact{font-size:var(--t-small);line-height:20px;margin-top:var(--s-4)}
+.hero__open{font-size:var(--t-small);line-height:20px;color:var(--muted);margin-top:var(--s-3)}
+@media (min-width:900px){
+ .hero__grid{align-content:center;min-height:calc(100svh - var(--nav) - var(--hgap) - var(--hpadb))}
+}
+@media (max-width:639px){.hero .btn-row .btn{flex:1 1 100%}}
+
+.type-moment{color:var(--red);font:700 var(--t-moment)/1 var(--font-display);letter-spacing:-0.025em;margin:var(--s-4) 0 var(--head-gap)}
+.visit__panel{grid-column:1 / -1;background:var(--g-alt);padding:var(--s-5)}
+.visit__hours{grid-column:1 / -1}
+.open-now{font:500 var(--t-name)/1.4 var(--font-text);margin-bottom:var(--s-4)}
+.addr{font-size:18px;line-height:28px}
+.visit__panel .btn-row{margin-top:var(--s-4)}
+.rows{list-style:none;margin:var(--s-5) 0 0;padding:0;border-top:1px solid var(--line)}
+.rows>li{border-bottom:1px solid var(--line);padding:10px 0}
+.hours{margin:0}
+.hours div{display:flex;justify-content:space-between;gap:var(--s-4);padding:10px 0;border-bottom:1px solid var(--line)}
+.hours dt,.hours dd{margin:0}
+.hours dd{font-variant-numeric:tabular-nums;color:var(--muted);text-align:right}
+.hours .is-today :is(dt,dd){font-weight:600;color:var(--ink)}
+.today{font:600 var(--t-label)/16px var(--font-text);color:var(--accent);margin-left:var(--s-2)}
+.addr a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.owner-slot{color:var(--muted);font-style:italic}
+.visit__notes{margin-top:var(--s-5);color:var(--muted)}
+@media (min-width:640px){.visit__panel{padding:var(--s-6)}.addr{font-size:20px;line-height:30px}}
+@media (min-width:768px){.visit__panel{grid-column:1 / span 6}.visit__hours{grid-column:7 / span 6}}
+@media (min-width:1024px){.visit__panel{padding:var(--s-7)}}
+
+.head-row{display:grid;gap:var(--s-4);margin-bottom:var(--head-gap)}
+.head-row p{color:var(--muted);max-width:56ch}
+@media (min-width:640px){.head-row{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--gutter);align-items:end}}
+
+#about .mo-wh__text{margin-top:var(--s-5);font:700 var(--t-h2)/1.16 var(--font-display);letter-spacing:var(--display-tracking);max-width:960px;text-wrap:pretty}
+.slots{margin-top:var(--head-gap)}
+.slot{grid-column:1 / -1;border:1px dashed var(--line-strong);background:var(--g-alt);display:grid;align-content:center;justify-items:start;gap:var(--s-2);padding:var(--s-5);color:var(--muted);font-size:var(--t-small);line-height:20px}
+.slot b{font:600 var(--t-label)/16px var(--font-text);color:var(--ink)}
+.slot p{max-width:40ch}
+.slot--note p{font-size:var(--t-body);line-height:1.625}
+.slot--photo{aspect-ratio:4 / 5;justify-items:center;text-align:center}
+@media (max-width:639px){.slot--photo{grid-column:span 6;padding:var(--s-3)}}
+@media (min-width:640px){.slot{grid-column:span 4}}
+
+.closing{background:var(--band);color:var(--band-ink);--bg:var(--band);--ink:var(--band-ink);--muted:var(--band-muted);--line:rgba(243,239,232,.22);--line-strong:rgba(243,239,232,.5);--action:#fbfaf7;--action-ink:#9e1529;--accent:#fbfaf7;--red:#fbfaf7}
+.closing>.wrap{display:grid;gap:var(--s-8);align-content:start}
+.close p{color:var(--muted);margin-top:var(--s-4);max-width:46ch}
+.close .btn-row{margin-top:var(--s-5)}
+.dir-wrap{display:grid;gap:var(--s-6)}
+.dir{display:grid;gap:var(--s-5)}
+.dir__addr{font:700 clamp(28px,1.6vw + 22px,40px)/1.15 var(--font-display)}
+.dir p{color:var(--muted)}
+.dir .dir__addr{color:var(--ink)}
+.dir .tap{color:var(--ink)}
+.fine{font-size:var(--t-small);line-height:20px;color:var(--muted);border-top:1px solid var(--line);padding-top:var(--s-4)}
+@media (min-width:640px){.dir{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter)}.dir>*{grid-column:span 6}}
+.closing{border-top:1px solid light-dark(transparent,#2c6b58)}
+
+.actionbar{display:none}
+@media (max-width:639px){
+ :root{--bar:calc(64px + env(safe-area-inset-bottom))}
+ .actionbar{display:block;position:fixed;inset:auto 0 0 0;z-index:8;background:var(--bg);border-top:1px solid var(--line);padding:8px var(--gut) calc(8px + env(safe-area-inset-bottom));transition:transform 240ms var(--m-ease)}
+ .actionbar .btn{width:100%}
+ html.js .actionbar[data-bar="hidden"]{transform:translateY(110%)}
+}
+@media (prefers-reduced-motion:reduce){.actionbar,.nav__links a::after{transition:none}}
+.svc-rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.svc-rows li{display:grid;padding:16px 0;border-bottom:1px solid var(--line);font:700 clamp(22px,1vw + 18px,30px)/1.2 var(--font-display)}
+#services{display:grid;align-content:center}
+.svc{grid-column:1 / -1}
+.svc-slot{grid-column:1 / -1}
+@media (min-width:768px){.svc{grid-column:1 / span 7}.svc-slot{grid-column:9 / span 4}}
+</style>
+<script>document.documentElement.classList.add('js','m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="kit/moments/moments.js"><link rel="modulepreload" href="kit/moments/lib.js"><link rel="modulepreload" href="kit/moments/word-highlight/moment.js">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="jerz-badge" viewBox="0 0 100 100"><rect width="100" height="100" fill="#1d6f5c"/>
+<rect x="2.5" y="2.5" width="95" height="95" fill="none" stroke="#c9b27a" stroke-width="1.6" opacity=".55"/>
+<path fill="#fff" d="M35.96875 29.475Q35.96875 31.225 34.3 32.29375Q32.63125 33.3625 29.66875 33.3625Q26.91875 33.3625 25.34375 32.2125Q23.768749999999997 31.0625 23.768749999999997 28.975Q23.768749999999997 27.7375 24.4625 26.96875Q25.15625 26.2 26.268749999999997 26.2Q27.318749999999998 26.2 27.987499999999997 26.8875Q28.65625 27.575 28.65625 28.85V30.0Q28.65625 30.7125 28.94375 31.0875Q29.23125 31.4625 29.78125 31.4625Q30.318749999999998 31.4625 30.5875 31.15625Q30.85625 30.85 30.85625 30.3125Q30.85625 29.7625 30.625 29.28125Q30.393749999999997 28.8 30.0875 28.225Q29.78125 27.65 29.55625 26.875Q29.331249999999997 26.1 29.331249999999997 24.975V19.487499999999997Q29.331249999999997 19.0125 29.143749999999997 18.79375Q28.956249999999997 18.575 28.568749999999998 18.4125L27.956249999999997 18.15Q27.518749999999997 17.9625 27.318749999999998 17.65625Q27.11875 17.35 27.11875 16.849999999999998Q27.11875 16.2625 27.4625 15.924999999999999Q27.80625 15.587499999999999 28.506249999999998 15.587499999999999H35.35625Q36.06875 15.587499999999999 36.4125 15.924999999999999Q36.75625 16.2625 36.75625 16.849999999999998Q36.75625 17.75 35.94375 18.1875L35.55625 18.4Q35.25625 18.575 35.09375 18.799999999999997Q34.93125 19.025 34.93125 19.475V24.4125Q34.93125 25.4 35.0875 26.06875Q35.24375 26.7375 35.45 27.25Q35.65625 27.7625 35.8125 28.275Q35.96875 28.7875 35.96875 29.475ZM44.418749999999996 23.0H48.443749999999994Q49.043749999999996 23.0 49.26875 22.7375Q49.49375 22.475 49.693749999999994 21.9Q49.856249999999996 21.4125 50.14375 21.20625Q50.43125 21.0 50.80625 21.0Q51.693749999999994 21.0 51.93125 21.975L52.70625 25.275Q52.856249999999996 25.9125 52.668749999999996 26.3Q52.481249999999996 26.6875 52.01875 26.8375Q51.61875 26.975 51.224999999999994 26.83125Q50.83125 26.6875 50.55625 26.3Q50.293749999999996 25.9375 50.068749999999994 25.74375Q49.84375 25.55 49.5125 25.475Q49.18125 25.4 48.59375 25.4H44.418749999999996ZM39.65625 16.75Q39.65625 16.162499999999998 40.006249999999994 15.831249999999999Q40.356249999999996 15.5 41.043749999999996 15.5H49.53125Q50.193749999999994 15.5 50.637499999999996 15.3875Q51.08125 15.274999999999999 51.4625 15.1625Q51.84375 15.05 52.26875 15.05Q53.05625 15.05 53.4375 15.475Q53.818749999999994 15.899999999999999 54.08125 16.8625L54.84375 19.5875Q54.99375 20.1375 54.70625 20.5125Q54.418749999999996 20.8875 53.89375 21.0Q53.418749999999996 21.1 52.981249999999996 20.93125Q52.543749999999996 20.7625 52.26875 20.1375Q51.96875 19.4375 51.675 19.01875Q51.381249999999994 18.6 51.043749999999996 18.3875Q50.70625 18.174999999999997 50.3 18.10625Q49.89375 18.0375 49.36875 18.0375H47.08125V28.4125Q47.08125 29.4375 47.58125 29.95Q48.08125 30.4625 48.99375 30.4625H49.606249999999996Q50.45625 30.4625 51.025 30.2875Q51.59375 30.1125 52.006249999999994 29.606250000000003Q52.418749999999996 29.1 52.80625 28.125Q53.03125 27.525 53.443749999999994 27.325Q53.856249999999996 27.125 54.40625 27.2375Q54.98125 27.3625 55.23125 27.825000000000003Q55.48125 28.2875 55.29375 28.9625L54.568749999999994 31.6375Q54.30625 32.5625 53.91875 33.00625Q53.53125 33.45 52.731249999999996 33.45Q52.318749999999994 33.45 51.943749999999994 33.337500000000006Q51.568749999999994 33.225 51.11874999999999 33.1125Q50.668749999999996 33.0 50.01875 33.0H41.043749999999996Q40.356249999999996 33.0 40.006249999999994 32.66875Q39.65625 32.3375 39.65625 31.75Q39.65625 30.8375 40.45625 30.4125L40.84375 30.2Q41.168749999999996 30.025 41.318749999999994 29.799999999999997Q41.46875 29.575 41.46875 29.125V19.375Q41.46875 18.924999999999997 41.318749999999994 18.7Q41.168749999999996 18.475 40.84375 18.299999999999997L40.45625 18.0875Q39.65625 17.6625 39.65625 16.75ZM74.94375 21.625Q74.94375 22.7 74.4625 23.65Q73.98125 24.6 73.09375 25.25625Q72.20625 25.9125 71.03125 26.125Q70.24375 26.25 69.68125 26.45625Q69.11875 26.6625 68.50625 26.825000000000003Q67.89375 26.9875 66.96875 26.9875Q66.31875 26.9875 65.7125 26.88125Q65.10625 26.775 64.59375 26.60625Q64.08125 26.4375 63.71875 26.2625L63.66875 24.112499999999997Q64.05625 24.3375 64.43125 24.456249999999997Q64.80625 24.575 65.2125 24.61875Q65.61875 24.6625 66.08125 24.6625Q67.61875 24.6625 68.43125 23.88125Q69.24375 23.1 69.24375 21.575Q69.24375 20.5125 68.78125 19.68125Q68.31875 18.85 67.5 18.375Q66.68125 17.9 65.58125 17.9H65.11875V29.125Q65.11875 29.6 65.275 29.81875Q65.43125 30.0375 65.74375 30.25L66.05625 30.45Q66.43125 30.6875 66.58125000000001 31.0Q66.73125 31.3125 66.73125 31.75Q66.73125 33.0 65.34375 33.0H59.08125Q58.39375 33.0 58.04375 32.66875Q57.69375 32.3375 57.69375 31.75Q57.69375 30.8375 58.49375 30.4125L58.88125 30.2Q59.20625 30.025 59.35625 29.799999999999997Q59.50625 29.575 59.50625 29.125V19.375Q59.50625 18.924999999999997 59.35625 18.7Q59.20625 18.475 58.88125 18.299999999999997L58.49375 18.0875Q57.69375 17.6625 57.69375 16.75Q57.69375 16.162499999999998 58.04375 15.831249999999999Q58.39375 15.5 59.08125 15.5H65.90625Q68.86875 15.5 70.88125 16.29375Q72.89375 17.0875 73.91874999999999 18.46875Q74.94375 19.85 74.94375 21.625ZM66.89375 25.8625 72.24375 25.2125 74.51875 29.4Q74.74375 29.8125 74.95 30.025Q75.15625 30.2375 75.58125 30.45Q75.93125 30.65 76.11250000000001 30.9625Q76.29375 31.275 76.29375 31.75Q76.29375 32.325 75.95625000000001 32.6625Q75.61875 33.0 74.90625 33.0H69.49375Q68.15625 33.0 68.15625 31.75Q68.15625 31.45 68.26875 31.225Q68.38125 31.0 68.59375 30.8125L68.75625 30.675Q68.86875 30.5625 68.89375000000001 30.3875Q68.91875 30.2125 68.79375 29.9375Z"/>
+<g fill="#fff" opacity=".85"><ellipse cx="69.50" cy="66.00" rx="1" ry="2.4" transform="rotate(65.0 69.50 66.00)"/><ellipse cx="69.07" cy="70.05" rx="1" ry="2.4" transform="rotate(77.0 69.07 70.05)"/><ellipse cx="67.81" cy="73.93" rx="1" ry="2.4" transform="rotate(89.0 67.81 73.93)"/><ellipse cx="65.78" cy="77.46" rx="1" ry="2.4" transform="rotate(101.0 65.78 77.46)"/><ellipse cx="63.05" cy="80.49" rx="1" ry="2.4" transform="rotate(113.0 63.05 80.49)"/><ellipse cx="59.75" cy="82.89" rx="1" ry="2.4" transform="rotate(125.0 59.75 82.89)"/><ellipse cx="56.03" cy="84.55" rx="1" ry="2.4" transform="rotate(137.0 56.03 84.55)"/><ellipse cx="52.04" cy="85.39" rx="1" ry="2.4" transform="rotate(149.0 52.04 85.39)"/><ellipse cx="47.96" cy="85.39" rx="1" ry="2.4" transform="rotate(161.0 47.96 85.39)"/><ellipse cx="43.97" cy="84.55" rx="1" ry="2.4" transform="rotate(173.0 43.97 84.55)"/><ellipse cx="40.25" cy="82.89" rx="1" ry="2.4" transform="rotate(185.0 40.25 82.89)"/><ellipse cx="36.95" cy="80.49" rx="1" ry="2.4" transform="rotate(197.0 36.95 80.49)"/><ellipse cx="34.22" cy="77.46" rx="1" ry="2.4" transform="rotate(209.0 34.22 77.46)"/><ellipse cx="32.19" cy="73.93" rx="1" ry="2.4" transform="rotate(221.0 32.19 73.93)"/><ellipse cx="30.93" cy="70.05" rx="1" ry="2.4" transform="rotate(233.0 30.93 70.05)"/><ellipse cx="30.50" cy="66.00" rx="1" ry="2.4" transform="rotate(245.0 30.50 66.00)"/><ellipse cx="30.93" cy="61.95" rx="1" ry="2.4" transform="rotate(257.0 30.93 61.95)"/><ellipse cx="32.19" cy="58.07" rx="1" ry="2.4" transform="rotate(269.0 32.19 58.07)"/><ellipse cx="34.22" cy="54.54" rx="1" ry="2.4" transform="rotate(281.0 34.22 54.54)"/><ellipse cx="36.95" cy="51.51" rx="1" ry="2.4" transform="rotate(293.0 36.95 51.51)"/><ellipse cx="40.25" cy="49.11" rx="1" ry="2.4" transform="rotate(305.0 40.25 49.11)"/><ellipse cx="43.97" cy="47.45" rx="1" ry="2.4" transform="rotate(317.0 43.97 47.45)"/><ellipse cx="47.96" cy="46.61" rx="1" ry="2.4" transform="rotate(329.0 47.96 46.61)"/><ellipse cx="52.04" cy="46.61" rx="1" ry="2.4" transform="rotate(341.0 52.04 46.61)"/><ellipse cx="56.03" cy="47.45" rx="1" ry="2.4" transform="rotate(353.0 56.03 47.45)"/><ellipse cx="59.75" cy="49.11" rx="1" ry="2.4" transform="rotate(365.0 59.75 49.11)"/><ellipse cx="63.05" cy="51.51" rx="1" ry="2.4" transform="rotate(377.0 63.05 51.51)"/><ellipse cx="65.78" cy="54.54" rx="1" ry="2.4" transform="rotate(389.0 65.78 54.54)"/><ellipse cx="67.81" cy="58.07" rx="1" ry="2.4" transform="rotate(401.0 67.81 58.07)"/><ellipse cx="69.07" cy="61.95" rx="1" ry="2.4" transform="rotate(413.0 69.07 61.95)"/><ellipse cx="73.37" cy="68.46" rx="1.1" ry="2.6" transform="rotate(121.0 73.37 68.46)"/><ellipse cx="72.35" cy="73.26" rx="1.1" ry="2.6" transform="rotate(133.0 72.35 73.26)"/><ellipse cx="70.35" cy="77.75" rx="1.1" ry="2.6" transform="rotate(145.0 70.35 77.75)"/><ellipse cx="67.46" cy="81.72" rx="1.1" ry="2.6" transform="rotate(157.0 67.46 81.72)"/><ellipse cx="63.81" cy="85.01" rx="1.1" ry="2.6" transform="rotate(169.0 63.81 85.01)"/><ellipse cx="59.56" cy="87.47" rx="1.1" ry="2.6" transform="rotate(181.0 59.56 87.47)"/><ellipse cx="54.89" cy="88.99" rx="1.1" ry="2.6" transform="rotate(193.0 54.89 88.99)"/><ellipse cx="50.00" cy="89.50" rx="1.1" ry="2.6" transform="rotate(205.0 50.00 89.50)"/><ellipse cx="45.11" cy="88.99" rx="1.1" ry="2.6" transform="rotate(217.0 45.11 88.99)"/><ellipse cx="40.44" cy="87.47" rx="1.1" ry="2.6" transform="rotate(229.0 40.44 87.47)"/><ellipse cx="36.19" cy="85.01" rx="1.1" ry="2.6" transform="rotate(241.0 36.19 85.01)"/><ellipse cx="32.54" cy="81.72" rx="1.1" ry="2.6" transform="rotate(253.0 32.54 81.72)"/><ellipse cx="29.65" cy="77.75" rx="1.1" ry="2.6" transform="rotate(265.0 29.65 77.75)"/><ellipse cx="27.65" cy="73.26" rx="1.1" ry="2.6" transform="rotate(277.0 27.65 73.26)"/><ellipse cx="26.63" cy="68.46" rx="1.1" ry="2.6" transform="rotate(289.0 26.63 68.46)"/><ellipse cx="26.63" cy="63.54" rx="1.1" ry="2.6" transform="rotate(301.0 26.63 63.54)"/><ellipse cx="27.65" cy="58.74" rx="1.1" ry="2.6" transform="rotate(313.0 27.65 58.74)"/><ellipse cx="29.65" cy="54.25" rx="1.1" ry="2.6" transform="rotate(325.0 29.65 54.25)"/><ellipse cx="32.54" cy="50.28" rx="1.1" ry="2.6" transform="rotate(337.0 32.54 50.28)"/><ellipse cx="36.19" cy="46.99" rx="1.1" ry="2.6" transform="rotate(349.0 36.19 46.99)"/><ellipse cx="40.44" cy="44.53" rx="1.1" ry="2.6" transform="rotate(361.0 40.44 44.53)"/><ellipse cx="45.11" cy="43.01" rx="1.1" ry="2.6" transform="rotate(373.0 45.11 43.01)"/><ellipse cx="50.00" cy="42.50" rx="1.1" ry="2.6" transform="rotate(385.0 50.00 42.50)"/><ellipse cx="54.89" cy="43.01" rx="1.1" ry="2.6" transform="rotate(397.0 54.89 43.01)"/><ellipse cx="59.56" cy="44.53" rx="1.1" ry="2.6" transform="rotate(409.0 59.56 44.53)"/><ellipse cx="63.81" cy="46.99" rx="1.1" ry="2.6" transform="rotate(421.0 63.81 46.99)"/><ellipse cx="67.46" cy="50.28" rx="1.1" ry="2.6" transform="rotate(433.0 67.46 50.28)"/><ellipse cx="70.35" cy="54.25" rx="1.1" ry="2.6" transform="rotate(445.0 70.35 54.25)"/><ellipse cx="72.35" cy="58.74" rx="1.1" ry="2.6" transform="rotate(457.0 72.35 58.74)"/><ellipse cx="73.37" cy="63.54" rx="1.1" ry="2.6" transform="rotate(469.0 73.37 63.54)"/></g>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" transform="skewX(-12) translate(13 0)">
+<path d="M38 58c1-3 4-5 7-4c3 1 6 1 9 0l6-1L41 77c3-2 6-2 9 0c3 2 7 2 11-1" stroke-width="4.4"/>
+<path d="M41 67.5h18" stroke-width="3.2"/>
+</g></symbol></svg>
+<header class="nav">
+ <div class="wrap nav__bar">
+  <a class="skip-link" href="#top">Skip to content</a>
+  <a class="brand" href="#top"><svg class="badge" aria-hidden="true" focusable="false"><use href="#jerz-badge"/></svg><span class="wm"><span class="sr">Jer-Z </span>Nails &amp; Spa</span></a>
+  <nav class="nav__links" aria-label="Sections"><a href="#visit">Visit</a><a href="#services">Services</a><a href="#about">About</a></nav>
+  <a class="btn btn--primary nav__book" href="tel:+18562229933">Call (856) 222-9933</a>
+  <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="sheet">Menu</button>
+ </div>
+</header>
+<div class="sheet" id="sheet" hidden>
+ <div class="wrap">
+  <nav aria-label="Sections menu"><a href="#visit">Visit</a><a href="#services">Services</a><a href="#about">About</a></nav>
+  <a class="btn btn--primary" href="tel:+18562229933">Call (856) 222-9933</a>
+  <p class="sheet__foot">200 Larchmont Boulevard, Suite 6<br>Mount Laurel, NJ 08054</p>
+ </div>
+</div>
+
+<main id="top">
+<section class="hero" id="hero" data-enter aria-labelledby="hero-h">
+ <div class="wrap hero__grid">
+  <div class="hero__text">
+   <p class="notice"><b>Sample only.</b> Jake made this draft for Jer-Z Nails and Spa to review. It is not the salon's official website.</p>
+   <h1 id="hero-h" data-enter-whole><svg class="badge" aria-hidden="true" focusable="false"><use href="#jerz-badge"/></svg><span class="sr">Jer-Z </span><span class="paint"><span class="paint__word">Nails &amp; Spa</span><svg class="paint__swash" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M8 7C90 4 220 2 398 5L399 19C300 21 200 22 120 21C70 21 30 22 8 20C0 19 0 8 8 7Z"/></svg><svg class="paint__brush" viewBox="0 90 130 140" aria-hidden="true" focusable="false">
+<g transform="translate(16 222) rotate(40)">
+ <path class="p-ink" d="M-13 -80V-140C-13 -144 -10 -147 -6 -147H6C10 -147 13 -144 13 -140V-80Z"/>
+ <path class="p-grip" d="M-6 -140V-88M0 -140V-88M6 -140V-88"/>
+ <rect class="p-ink" x="-10" y="-82" width="20" height="7" rx="1.5"/>
+ <rect class="p-deep" x="-2.5" y="-75" width="5" height="44"/>
+ <path class="p-red" d="M-5 -33H5L9 -24C10 -12 8 -3 3 1C1 2 -1 2 -3 1C-8 -3 -10 -12 -9 -24Z"/>
+ <path class="p-wet" d="M-4 -22C-5 -14 -4 -8 -2 -4"/>
+</g>
+</svg></span><span class="h1-place">in Mount Laurel, New Jersey</span></h1>
+   <p class="hero__lead">Manicures, pedicures, gel, acrylic and nail art.</p>
+   <div class="btn-row"><a class="btn btn--primary" id="hero-book" href="tel:+18562229933">Call (856) 222-9933</a></div>
+   <p class="hero__fact">Open Tuesday to Sunday. Closed Mondays.</p>
+   <p class="hero__open" data-open-now hidden></p>
+  </div>
+ </div>
+</section>
+
+<section id="visit" aria-labelledby="visit-h">
+ <div class="wrap">
+  <h2 id="visit-h">Find us</h2>
+  <p class="type-moment"><a class="m-link" href="https://www.google.com/maps/search/?api=1&amp;query=Jer-Z+Nails+and+Spa+200+Larchmont+Blvd+Mount+Laurel+NJ+08054" target="_blank" rel="noopener">200 Larchmont Boulevard</a></p>
+  <div class="grid">
+   <div class="visit__panel">
+    <p class="open-now" data-open-now hidden></p>
+    <p class="addr"><a href="https://www.google.com/maps/search/?api=1&amp;query=Jer-Z+Nails+and+Spa+200+Larchmont+Blvd+Mount+Laurel+NJ+08054" target="_blank" rel="noopener">200 Larchmont Boulevard, Suite 6<br>Mount Laurel, NJ 08054</a></p>
+    <div class="btn-row"><a class="m-link tap" href="tel:+18562229933">Call (856) 222-9933</a></div>
+    <ul class="rows">
+     <li><b>Booking ahead is best.</b> Call to ask about walk-ins.</li>
+     <li>There's a parking lot, and cards are accepted.</li>
+     <li class="owner-slot">Placeholder: a landmark that helps people find Suite 6</li>
+    </ul>
+   </div>
+   <div class="visit__hours">
+    <h3 class="label">Opening hours</h3>
+    <dl class="hours" id="week">
+     <div data-day="1"><dt>Monday</dt><dd>Closed</dd></div>
+     <div data-day="2"><dt>Tuesday</dt><dd>10 AM to 7 PM</dd></div>
+     <div data-day="3"><dt>Wednesday</dt><dd>10 AM to 7 PM</dd></div>
+     <div data-day="4"><dt>Thursday</dt><dd>10 AM to 7 PM</dd></div>
+     <div data-day="5"><dt>Friday</dt><dd>10 AM to 7 PM</dd></div>
+     <div data-day="6"><dt>Saturday</dt><dd>9 AM to 6 PM</dd></div>
+     <div data-day="0"><dt>Sunday</dt><dd>10 AM to 4 PM</dd></div>
+    </dl>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="services" aria-labelledby="services-h">
+ <div class="wrap">
+  <div class="head-row">
+   <h2 id="services-h">Services</h2>
+   <p>Call for prices.</p>
+  </div>
+  <div class="grid">
+   <ul class="svc svc-rows">
+    <li><span>Manicures</span></li>
+    <li><span>Pedicures</span></li>
+    <li><span>Gel nails</span></li>
+    <li><span>Acrylic nails</span></li>
+    <li><span>Nail art and custom designs</span></li>
+   </ul>
+   <div class="slot slot--note svc-slot">
+    <b>Placeholder: price list</b>
+    <p>The salon's own menu with prices, and any spa services beyond nails, so people know the cost before they call.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="about" data-moment="word-highlight" aria-labelledby="about-h">
+ <div class="wrap">
+  <h2 id="about-h">About the salon</h2>
+  <p class="mo-wh__text">Your nails done six days a week, <strong>Sundays</strong> included.</p>
+  <div class="grid slots">
+   <div class="slot slot--note">
+    <b>Placeholder: owner's note</b>
+    <p>A few lines from the owner: how long Jer-Z has been in Mount Laurel and what you'd like people to know.</p>
+   </div>
+   <div class="slot slot--photo" role="img" aria-label="Placeholder for the salon's own photo of the pedicure chairs">
+    <b>Placeholder: salon photo</b>
+    <p>The pedicure chairs, from the door</p>
+   </div>
+   <div class="slot slot--photo" role="img" aria-label="Placeholder for the salon's own photo of a finished set">
+    <b>Placeholder: nail photo</b>
+    <p>A finished set, close up</p>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="closing" aria-labelledby="close-h">
+ <div class="wrap">
+  <div class="close">
+   <h2 id="close-h">Call to book or ask a question</h2>
+   <div class="btn-row"><a class="btn btn--primary" href="tel:+18562229933">Call (856) 222-9933</a></div>
+  </div>
+  <div class="dir-wrap">
+   <div class="dir">
+    <div>
+     <p class="dir__addr">200 Larchmont Boulevard, Suite 6<br>Mount Laurel, NJ 08054</p>
+    </div>
+   </div>
+   <p class="fine">Sample website made by Jake for Jer-Z Nails and Spa to review, not the salon's official site. The address, phone number, hours and services come from public directory listings as of December 17, 2026.</p>
+  </div>
+ </div>
+</footer>
+
+<div class="actionbar" data-bar="hidden">
+ <a class="btn btn--primary" href="tel:+18562229933">Call (856) 222-9933</a>
+</div>
+<script>
+{
+/* Open now and today's row, in the salon's own time zone. Minutes after midnight; null = closed. */
+const hours={0:[600,960],1:null,2:[600,1140],3:[600,1140],4:[600,1140],5:[600,1140],6:[540,1080]};
+const dayNames=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const clock=m=>{const h=Math.floor(m/60),mm=m%60;return ((h%12)||12)+(mm?':'+String(mm).padStart(2,'0'):'')+(h<12?' AM':' PM')};
+const nowNJ=()=>{
+ const d=new Date();
+ try{
+  const p={};
+  new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'})
+   .formatToParts(d).forEach(x=>{p[x.type]=x.value});
+  const day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday);
+  if(day>=0)return {day,min:(Number(p.hour)%24)*60+Number(p.minute)};
+ }catch(e){}
+ return {day:d.getDay(),min:d.getHours()*60+d.getMinutes()};
+};
+const nextOpen=day=>{for(let i=1;i<=7;i++){const d=(day+i)%7;if(hours[d])return i===1?`tomorrow at ${clock(hours[d][0])}`:`${dayNames[d]} at ${clock(hours[d][0])}`}return ''};
+const statuses=[...document.querySelectorAll('[data-open-now]')];
+const week=document.getElementById('week');
+const update=()=>{
+ const {day,min}=nowNJ();
+ const today=hours[day];
+ let msg;
+ if(today&&min<today[0])msg=`Closed now, opens today at ${clock(today[0])}`;
+ else if(today&&min<today[1])msg=`Open now, until ${clock(today[1])}`;
+ else msg=`Closed now, opens ${nextOpen(day)}`;
+ statuses.forEach(el=>{el.textContent=msg;el.hidden=false});
+ week.querySelectorAll('[data-day]').forEach(row=>{
+  const t=Number(row.dataset.day)===day;
+  row.classList.toggle('is-today',t);
+  const tag=row.querySelector('.today');
+  if(t&&!tag)row.querySelector('dt').insertAdjacentHTML('beforeend','<span class="today">Today</span>');
+  if(!t&&tag)tag.remove();
+ });
+};
+update();
+setInterval(update,60000);
+
+/* The menu sheet under 1024px: closes on any tap inside it and on Escape */
+const toggle=document.querySelector('.nav__toggle');
+const sheet=document.getElementById('sheet');
+const setMenu=open=>{
+ sheet.hidden=!open;
+ toggle.setAttribute('aria-expanded',String(open));
+ toggle.textContent=open?'Close':'Menu';
+};
+toggle.addEventListener('click',()=>setMenu(sheet.hidden));
+sheet.addEventListener('click',()=>setMenu(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!sheet.hidden){setMenu(false);toggle.focus()}});
+matchMedia('(min-width: 1024px)').addEventListener('change',e=>{if(e.matches)setMenu(false)});
+
+/* The phone bar: up once the hero's button has scrolled away, down while another booking button is on screen */
+const bar=document.querySelector('.actionbar');
+const heroBtn=document.getElementById('hero-book');
+const twins=[...document.querySelectorAll('main a[href^="tel:"], footer a[href^="tel:"]')];
+let raf=0;
+const onScreen=el=>{const r=el.getBoundingClientRect();return r.width>0&&r.bottom>0&&r.top<innerHeight};
+const sync=()=>{
+ raf=0;
+ const passed=heroBtn.getBoundingClientRect().bottom<0;
+ const show=passed&&!twins.some(onScreen);
+ if(!show&&bar.contains(document.activeElement))return;
+ bar.dataset.bar=show?'shown':'hidden';
+ bar.inert=!show;
+};
+const req=()=>{if(!raf)raf=requestAnimationFrame(sync)};
+addEventListener('scroll',req,{passive:true});
+addEventListener('resize',req);
+sync();
+}
+</script>
+<script type="module" src="kit/motion/motion.js"></script>
+<script type="module" src="kit/moments/moments.js"></script>
+<script>
+{
+/* The hero's paint stroke: once on load the brush paints the words in. Reduced motion or motion off: it just rests painted. */
+const paint=document.querySelector('.paint');
+const html=document.documentElement;
+if(paint&&paint.animate&&matchMedia('(prefers-reduced-motion: no-preference)').matches&&html.dataset.motion!=='off'){
+ const word=paint.querySelector('.paint__word'),sw=paint.querySelector('.paint__swash'),brush=paint.querySelector('.paint__brush');
+ const go=()=>{
+  const w=word.getBoundingClientRect().width;
+  const o={duration:1500,delay:800,easing:'cubic-bezier(.5,.05,.3,1)',fill:'backwards'};
+  word.animate([{clipPath:'inset(-30% 100% -30% -5%)'},{clipPath:'inset(-30% 0 -30% -5%)'}],o);
+  sw.animate([{clipPath:'inset(-50% 100% -50% 0)'},{clipPath:'inset(-50% 0 -50% 0)'}],o);
+  brush.animate([{transform:`translateX(${-w}px)`},{transform:'translateX(0)'}],o);
+ };
+ (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(go);
+}
+}
+</script>
+</body>
+</html>
