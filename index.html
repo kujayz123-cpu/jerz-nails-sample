@@ -363,6 +363,7 @@ footer b{color:var(--ink)}
 document.documentElement.classList.add('js');
 (function(){
  var now=new Date(),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+ try{var parts={};new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(now).forEach(function(x){parts[x.type]=x.value});d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(parts.weekday);h=(+parts.hour%24)+(+parts.minute)/60}catch(e){}
  var open={0:[10,16],1:null,2:[10,19],3:[10,19],4:[10,19],5:[10,19],6:[9,18]};
  var row=document.querySelector('#hours tr[data-d="'+d+'"]');if(row)row.classList.add('is-today');
  var t=document.getElementById('today-line');if(!t)return;
